@@ -1,0 +1,10 @@
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+gunicorn==22.0.0
+Flask-Migrate
+Alembic~=1.17.1
+SQLAlchemy~=2.0.43
+flask-cors
+flask-smorest
+marshmallow
+flasgger
